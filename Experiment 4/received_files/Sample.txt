@@ -1,3 +1,0 @@
-Hello, this is TCP file transfer experiment.
-My name is Sai Krishna.
-Computer Networks Laboratory.
